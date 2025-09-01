@@ -1,0 +1,63 @@
+/* 
+body{
+    padding:0%;
+    margin: 0%;
+
+}
+
+.login-main{
+    display:  flex;
+    flex-direction: column;    
+    align-items: center;
+    font-size: 1.5rem;    
+    border: 10px solid rgba(164, 12, 12, 0.711);
+    background-color: blue;
+   
+}
+
+.login-inside{
+    display: flex;
+    flex-direction:  column;
+    gap: 10px;
+    
+} */
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f7f7;
+}
+
+.nav {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06)
+}
+
+.auth-page {
+    max-width: 420px;
+    margin: 48px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06)
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px
+}
+
+.auth-form input {
+    padding: 10px;
+    font-size: 16px
+}
+
+.auth-form button {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer
+}
